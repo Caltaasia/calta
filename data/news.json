@@ -1,35 +1,25 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-08T16:05:43.149040+00:00",
+  "updatedAt": "2026-12-09T18:35:03.090940+00:00",
   "items": [
     {
       "source": "logistan.info",
       "topic": "Порты",
       "title": "Казахстан запускает контейнерные маршруты из Центральной Азии в Европу через порт Курык",
-      "summary": "По сути, казахстан рассчитывает усилить роль порта Курык в Среднем коридоре и наладить контейнерные доставка из Центральной Азии в Турцию и Европу. Кроме того, фактически, логистическим оператором группы MSC — для этого Semurg Invest объединила усилия с Medlog.",
+      "summary": "Как отмечается, казахстан рассчитывает усилить роль порта Курык в Среднем коридоре и наладить контейнерные транспортировка из Центральной Азии в Турцию и Европу. Также отмечается, что судя по всему, для этого Semurg Invest объединила усилия с Medlog — логистическим оператором группы MSC.",
       "publishedAt": "Tue, 08 Dec 2026 04:20:00 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1741241858269-2917806a33f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8OHx8Y29udGFpbmVyJTIwY2VudHJhbCUyMGFzaWF8ZW58MXwwfHx8MTc5Njc0NTkzOHww&ixlib=rb-4.1.0&q=80&w=1080"
-      }
-    },
-    {
-      "source": "logistan.info",
-      "topic": "Инфраструктура",
-      "title": "Какие инфраструктурные проекты Афганистана застряли на стадии планирования?",
-      "summary": "Соответствующий показатель, по последним данным, находится на уровне 2021. Помимо этого, судя по всему, к таким выводам пришли авторы «Афганистан Интернешнл». По имеющимся данным, как отмечается, приостановлена — по их данным, часть проектов остановилась на стадии исследований и проектирования, часть.",
-      "publishedAt": "Mon, 07 Dec 2026 11:14:00 +0000",
-      "photo": {
-        "url": "https://images.unsplash.com/photo-1784390436145-e195b74c7e14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8OXx8aW5mcmFzdHJ1Y3R1cmUlMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk2NzQ1OTM4fDA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1583686298564-46fbffda0707?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8MTB8fGNvbnRhaW5lcnxlbnwxfDB8fHwxNzk2ODQxMjk4fDA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     },
     {
       "source": "inform.kz",
       "topic": "Транспорт",
       "title": "Автоперевозки между Казахстаном и Китаем выросли на 71%",
-      "summary": "Согласно приведённым цифрам, показатель достигает 2026. Также отмечается, что фактически, на фоне роста торговли страны намерены расширять совместные производства, развивать электронную коммерцию и привлекать новые вложения, пресс-службу Правительства РК.",
+      "summary": "Соответствующий показатель, по последним данным, находится на уровне 2026. Вместе с тем, фактически, на фоне роста торговли страны намерены расширять совместные производства, развивать электронную коммерцию и привлекать новые вложения, пресс-службу Правительства РК.",
       "publishedAt": "2026-12-02T10:17:00+05:00",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1774850812167-871bdda87f52?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8NHx8dHJhbnNwb3J0YXRpb24lMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk2NzQ1OTQyfDA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1793648127170-fea54f4f267c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8NXx8dHJhbnNwb3J0YXRpb24lMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk2ODQxMzAxfDA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     }
   ]
