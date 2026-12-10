@@ -1,25 +1,35 @@
 {
   "isDemo": false,
-  "updatedAt": "2026-12-09T18:35:03.090940+00:00",
+  "updatedAt": "2026-12-10T20:26:08.886302+00:00",
   "items": [
     {
       "source": "logistan.info",
-      "topic": "Порты",
-      "title": "Казахстан запускает контейнерные маршруты из Центральной Азии в Европу через порт Курык",
-      "summary": "Как отмечается, казахстан рассчитывает усилить роль порта Курык в Среднем коридоре и наладить контейнерные транспортировка из Центральной Азии в Турцию и Европу. Также отмечается, что судя по всему, для этого Semurg Invest объединила усилия с Medlog — логистическим оператором группы MSC.",
-      "publishedAt": "Tue, 08 Dec 2026 04:20:00 +0000",
+      "topic": "Транспорт",
+      "title": "До 20 авиарейсов в неделю разрешат выполнять между Узбекистаном и Японией",
+      "summary": "Как следует из доступных сведений, речь идёт о 14. При этом как отмечается, справка LogiStan: В настоящее время прямые пассажирские рейсы между странами выполняет узбекская компания Uzbekistan Airways. Вместе с тем, фактически, частота рейсов — один раз в неделю.",
+      "publishedAt": "Thu, 10 Dec 2026 14:07:00 +0000",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1583686298564-46fbffda0707?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8MTB8fGNvbnRhaW5lcnxlbnwxfDB8fHwxNzk2ODQxMjk4fDA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8NXx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTY5MzQzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080"
+      }
+    },
+    {
+      "source": "logistan.info",
+      "topic": "Грузы",
+      "title": "Changan ищет перевозчиков для отправки 10,2 тыс. контейнеров с автокомплектами в Казахстан",
+      "summary": "По имеющимся данным, ключевой показатель составляет 2027. Также отмечается, что фактически, фактический объём отгрузок будет зависеть от производственного графика заводов. При этом соответствующий показатель, по последним данным, находится на уровне 6 896.",
+      "publishedAt": "Thu, 10 Dec 2026 10:03:00 +0000",
+      "photo": {
+        "url": "https://images.unsplash.com/photo-1565891741441-64926e441838?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8Nnx8bG9naXN0aWNzJTIwdHJhbnNwb3J0fGVufDF8MHx8fDE3OTY5MzQzNjR8MA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     },
     {
       "source": "inform.kz",
       "topic": "Транспорт",
       "title": "Автоперевозки между Казахстаном и Китаем выросли на 71%",
-      "summary": "Соответствующий показатель, по последним данным, находится на уровне 2026. Вместе с тем, фактически, на фоне роста торговли страны намерены расширять совместные производства, развивать электронную коммерцию и привлекать новые вложения, пресс-службу Правительства РК.",
+      "summary": "Как следует из доступных сведений, речь идёт о 2026. Кроме того, судя по всему, на фоне роста торговли страны намерены расширять совместные производства, развивать электронную коммерцию и привлекать новые вложения, пресс-службу Правительства РК.",
       "publishedAt": "2026-12-02T10:17:00+05:00",
       "photo": {
-        "url": "https://images.unsplash.com/photo-1793648127170-fea54f4f267c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8NXx8dHJhbnNwb3J0YXRpb24lMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk2ODQxMzAxfDA&ixlib=rb-4.1.0&q=80&w=1080"
+        "url": "https://images.unsplash.com/photo-1793732440146-45a98c68d165?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDQ2ODEwfDB8MXxzZWFyY2h8N3x8dHJhbnNwb3J0YXRpb24lMjBjZW50cmFsJTIwYXNpYXxlbnwxfDB8fHwxNzk2OTM0MzY4fDA&ixlib=rb-4.1.0&q=80&w=1080"
       }
     }
   ]
